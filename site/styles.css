@@ -764,6 +764,16 @@ h3 {
   text-transform: uppercase;
 }
 
+.certification-list small {
+  display: block;
+  margin-top: 4px;
+  color: var(--ink-soft);
+}
+
+.certification-list + h3 {
+  margin-top: 32px;
+}
+
 .research-section {
   background: #eef2f8;
   border-block: 1px solid #d1d9e7;
